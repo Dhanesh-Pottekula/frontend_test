@@ -1,23 +1,22 @@
-import logo from './logo.svg';
+
 import './App.css';
+import BuggyNotifications from './Components/Buggy/Buggy';
+import Buggy_useEffect from './Components/Buggy/Buggy_useEffect';
+import Counter from './Components/Buggy/Counter_bug';
+import EmployeeSearch from './Components/Optimization/Employ_1';
+import Parent from './Components/Optimization/Parent_child_opt';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div style={{ padding: "2rem" }}>
+      
+      {/* <EmployeeSearch /> */}
+      {/* <Parent /> */}
+
+
+      {/* <BuggyNotifications /> */}
+      {/* <Buggy_useEffect/> */}
+      {/* <Counter /> */}
     </div>
   );
 }
