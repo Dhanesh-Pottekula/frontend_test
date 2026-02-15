@@ -13,7 +13,6 @@ export default function EmployeeSearch() {
   const [search, setSearch] = useState("");
   const [selectedId, setSelectedId] = useState(null);
 
-  // 🔥 UNOPTIMIZED DERIVED DATA
   const filtered = EMPLOYEES.filter((emp) =>
     emp.name.toLowerCase().includes(search.toLowerCase())
   );
