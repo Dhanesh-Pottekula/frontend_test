@@ -5,7 +5,14 @@ export default function Counter() {
   const increment = () => {
     //increment the state by 2
     setCount(count + 1);
-    setCount(count + 1);
+    // After 1 second, increment the state by 1
+    incrementAfterOneSecond(count)
+  }
+
+  const incrementAfterOneSecond = (count) => {
+    setTimeout(() => {
+      setCount(count + 1);
+    }, 1000);
   }
 
   return (
