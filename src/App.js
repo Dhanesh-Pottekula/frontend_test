@@ -15,7 +15,7 @@ function App() {
       {/* <Parent /> */}
 
 
-      {/* <BuggyNotifications /> */}
+      <BuggyNotifications />
       {/* <Buggy_useEffect/> */}
       {/* <Counter /> */}
 

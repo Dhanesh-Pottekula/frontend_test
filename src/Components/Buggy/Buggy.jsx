@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from "react";
 
 export default function BuggyNotifications() {
+  const [count, setCount] = useState(0);
+
   const [notifications, setNotifications] = useState([
     { id: 1, title: "Welcome", read: false },
     { id: 2, title: "New Message", read: false },
@@ -18,6 +20,9 @@ export default function BuggyNotifications() {
 
   return (
     <div style={{ padding: "1rem", maxWidth: 400 }}>
+      <p>Counter: {count}</p>
+      <button onClick={() => setCount(count + 1)}>Increment</button>
+      <button onClick={() => setCount(count - 1)} style={{ marginLeft: "0.5rem" }}>Decrement</button>
 
       <ul>
         {notifications.map((n, index) => (
